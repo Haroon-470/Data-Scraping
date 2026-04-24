@@ -1,0 +1,14 @@
+[project]
+name = "data-scraping"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "jupyter>=1.1.1",
+    "lxml>=6.1.0",
+    "notebook>=7.5.5",
+    "pandas>=3.0.2",
+    "requests>=2.33.1",
+]
