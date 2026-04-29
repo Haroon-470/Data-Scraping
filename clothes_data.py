@@ -4,7 +4,7 @@ import pandas as pd
 import time
 import random
 
-BASE_URL = "https://jildcraft.com"
+BASE_URL = "https://www.apple.com"
 SITEMAP_URL = f"{BASE_URL}/sitemap.xml"
 #SITEMAP_URL = "https://hsxtech.net/sitemap_index.xml"
 HEADERS = {
@@ -108,9 +108,9 @@ def run_scraper(limit=None):
 
     # Save data
     df = pd.DataFrame(all_products)
-    df.to_csv("jildcraft_products.csv", index=False)
+    df.to_csv("iphone8_products.csv", index=False)
 
-    print("\n✅ Done! Saved to jildcraft_products.csv")
+    print("\n✅ Done! Saved to iphone8_products.csv")
 
 
 if __name__ == "__main__":

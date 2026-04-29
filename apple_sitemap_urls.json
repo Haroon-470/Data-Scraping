@@ -1,0 +1,5076 @@
+{
+  "scraped_at": "2026-04-29T11:30:47.436634",
+  "total_urls": 845,
+  "urls": [
+    {
+      "loc": "https://www.apple.com/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/50-years-of-thinking-different/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/accessibility/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/accessibility/assistive-technologies/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/accessibility/designed-for-students/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/accessibility/features/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/accessibility/features/?cognitive",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/accessibility/features/?hearing",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/accessibility/features/?mobility",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/accessibility/features/?speech",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/accessibility/features/?vision",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/accessibility/labels/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airplay/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-4/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-4/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-4/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-max/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-max/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-max/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-pro/?campaign=true",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-pro/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-pro/feature-availability/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-pro/hearing-health/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods-pro/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airpods/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/airtag/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/app-store/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/app-store/developing-for-the-app-store/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-Disney_learn-apl-ref-211217",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-Gear_learn-apl-ref-220408",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-LEGOSW_learn-apl-ref-211119",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-NickTennis_learn-apl-ref-220121",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-Warp_learn-apl-ref-220521",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-Wylde_learn-apl-ref-220218",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-cook_learn-apl-ref-220617",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-cray-learn-apl-ref-230804",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-epxoxo_learn-apl-ref-220106",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-hero_lrn-apl-ref-230504",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-hw_bundle-apl-ref-211025",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-hw_bundle-apl-ref-220305",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-jj2_learn-apl-ref-220819",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-kitty_learn-apl-ref-230728",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-lrn_tle-apl-ref-210416",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-lrn_tle-apl-ref-210430",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-lrn_tle-apl-ref-210507",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-lrn_tle-apl-ref-210709",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-lrn_tle-apl-ref-210820",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-nba_learn-apl-ref-230309",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-pony_learn-apl-ref-111216",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-sst_learn-apl-ref-220717",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/?itscg=10000&itsct=arc-0-apl_hp-who_learn-apl-ref-230407",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-arcade/how-to/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-books/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-card/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-card/family/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-card/features/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-card/financial-health/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-card/how-to/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-card/monthly-installments/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-cash/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-creator-studio/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-events/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-events/?useASL=true",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-fitness-plus/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-intelligence/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-music/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-news/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-news/publications/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-one/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-pay/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-pay/how-to/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-pencil/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-podcasts/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-tv-4k/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-tv-4k/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-tv-app/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-tv/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-tv/?itscg=10000&itsct=atv-0-apl_hp-pmo_lrn-apl-avl-210916",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-vision-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-vision-pro/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-for-your-kids/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-hermes/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-nike/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-se-3/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-se-3/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-se-3/why-apple-watch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-series-11/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-series-11/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-series-11/why-apple-watch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-ultra-3/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-ultra-3/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apple-watch-ultra-3/why-apple-watch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/applecare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/applecare/?filter=apple-vision-pro",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/applecare/?filter=headphones",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/applecare/?filter=homepod",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/applecare/?filter=ipad",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/applecare/?filter=iphone",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/applecare/?filter=mac",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/applecare/?filter=tv",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/applecare/?filter=watch",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/apps/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/augmented-reality/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/batteries/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/batteries/maximizing-performance/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/batteries/service-and-recycling/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/batteries/why-lithium-ion/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/apple-vision-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/resources/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/construction/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/construction/fulton-hogan/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/construction/rogers-obrien/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/financial-services/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/financial-services/bdc/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/financial-services/inter/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/financial-services/tochigi-bank/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/insurance/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/insurance/aia-china/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/insurance/zurich/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/manufacturing/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/manufacturing/ash-cloud/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/manufacturing/bsh/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/manufacturing/vestas/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/manufacturing/volvo/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/manufacturing/want-want/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/professional-services/foncia/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/retail/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/retail/bestseller/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/retail/hastens/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/retail/heb/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/retail/himo-group/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/retail/laura-canada/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/retail/rituals/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/tech/sap/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/tech/zoho/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/transportation/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/transportation/finnair/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/transportation/tokyo-metro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/transportation/united/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/enterprise/success-stories/utilities/openreach/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/mac-does-that/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/aj-hackett-bungy-new-zealand/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/bicycles-quilicot/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/dance/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/dans-pet-care/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/hello-vet/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/jaunt/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/nagomi-pharmacy/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/rmwilliams/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/saturnbird/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/senor-sisig/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/sock-club/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/the-dinner-ladies/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/business/small-business/success-stories/tut-tut/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/accessibility.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/accommodation.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/life-at-apple.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/life-at-apple/benefits.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/life-at-apple/dna.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/life-at-apple/shared-values.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/life-at-apple/shared-values.html?int_cid=accessibility-day&board_id=JB092",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/work-at-apple.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/work-at-apple/locations.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/work-at-apple/retail.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/work-at-apple/students.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/work-at-apple/teams.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/work-at-apple/teams/hardware.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/work-at-apple/teams/machine-learning-and-ai.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/work-at-apple/teams/software-and-services.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/careers/us/work-at-apple/teams/support-and-service.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/child-safety/rc-u13/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/child-safety/rc/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/child-safety/rp/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/choose-country-region/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/community-letter-from-tim/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/compliance/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/compliance/policies/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/compliance/speak-up/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/compliance/third-parties/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/compliance/training/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/compliance/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/contact/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/contact/feedback/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/diversity/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education-initiative/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/alferos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/ayala/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/cai/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/chuenchompoo/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/goss/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/hernandez/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/li/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/lim-chan/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/masacoo/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/nanba/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/parekh/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/patil/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/pengilly/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/preenapun/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/reinicke/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/scaggs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/su/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/sukonpatip/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/sumettavanich/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/suresh/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/thomas/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/vu/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/wang/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/wannakit/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/yee/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/college-students/success-stories/yu/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/app-development/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/how-to-buy/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/academy-art-university/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/ajuan-mance/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/anahuac-cancun-university/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/bill-adams/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/brad-bergsma/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/duke-university/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/ichiro-iimura/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/jessica-watson/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/john-volckens/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/mayuree-srikulwong/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/raymundo-magos-hernandez/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/san-diego-state-university/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/sathya-gopalakrishnan/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/shanghai-business-school/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/sharon-walsh/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/siriwan-chatmaneerungcharoen/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/university-kentucky/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/university-nebraska/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/walter-barbieri/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/higher-education/success-stories/youngmoo-kim/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/apple-distinguished-schools/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/deploy-and-manage/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/learn-to-code/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/professional-learning/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/apple-learning-coach/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/assumption/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/berwyn/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/brisbane/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/centro-escolar/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/corpus-christi/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/dincao/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/dsb1/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/everyone-can-code/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/fairview/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/gardens/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/greenside/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/hirakata-city/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/holsworthy/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/istituto/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/koh-maphrao/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/lewis/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/madrasah-alsagoff/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/mallya-aditi/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/mcps/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/niigata-city/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/nowra/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/remote-learning/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/rotorua/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/satitpim/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/scottish-borders/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/sewanhaka/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/sisler/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/st-andrews/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/st-pierre-de-la-mer/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/stowe/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/township/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/windsor/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/success-stories/zhiqing/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/k12/teaching-tools/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/education/success-stories/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/environment/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/environment/answers/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/families/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/family-sharing/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/airpods/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/airtag/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/apple-fitness-plus/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/apple-music/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/apple-news/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/apple-pay/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/apple-podcasts/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/apple-school-manager/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/apple-sports/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/apple-tv-app/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/apple-tv/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/apple-vision-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/automator/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/books-ios-ipados/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/books/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/calendar/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/camera/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/classroom-ios-ipados/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/classroom-mac/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/compressor/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/configurator/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/contacts/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/displays/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/dvdplayer/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/facetime/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/final-cut-camera/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/finalcutpro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/freeform/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/garageband-ios-ipados/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/garageband/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/health/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/home-app/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/homepod/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/icloud/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/imac-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/imac/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/imovie-ios-ipados/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/imovie/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/invites/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/ipad/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/iphone/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/itunes-store/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/journal/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/keynote/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/logic-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/mac-mini/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/mac-studio/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/macbook-air/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/macbook-neo/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/macbook-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/macbook/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/macos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/magic-mouse/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/mail/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/mainstage/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/maps-ios-ipados/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/maps-mac/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/messages-ios-ipados/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/messages/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/motion/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/notes/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/numbers/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/pages/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/passwords/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/photos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/pixelmator-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/quicktime/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/reminders/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/remotedesktop/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/safari/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/server/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/stocks/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/time-machine/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/translate/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/voice-memos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/watch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/feedback/weather/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/final-cut-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/financing/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/government/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/government/resources/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/government/success-stories/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/government/success-stories/cpkc/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/government/success-stories/energy-queensland/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/government/success-stories/north-shore/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/government/success-stories/tokyo-metro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/government/success-stories/umc-utrecht/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/health/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/healthcare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/healthcare/home-care/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/healthcare/hospital-care/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/healthcare/success-stories/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/home-app/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/home-app/accessories/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/homepod-2nd-generation/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/homepod-2nd-generation/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/homepod-mini/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/homepod-mini/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/icloud/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/icloud/find-my/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/imac/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/imac/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/imac/mac-does-that/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/imac/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ios/business-chat/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ios/carplay/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ios/carplay/available-models/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ios/feature-availability/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ios/garageband/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad-11/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad-11/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad-air/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad-air/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad-keyboards/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad-mini/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad-mini/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad-pro/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/?focus=apple-intelligence",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/?focus=apple-pencil",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/?focus=creativity",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/?focus=entertainment",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/?focus=ipados-apps",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/?focus=learning",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/?focus=productivity",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/cellular/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/cellular/networks/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/ipad/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-16/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-17-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-17-pro/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-17-pro/switch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-17/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-17/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-17/switch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-17e/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-17e/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-17e/switch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-air/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-air/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone-air/switch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone/?section-banner-soip-suerte",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone/battery.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone/buy/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone/cellular/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/iphone/switch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/itunes/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/keynote/compatibility/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/adrian-perica/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/craig-federighi/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/deirdre-obrien/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/eddy-cue/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/greg-joswiak/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/isabel-ge-mahe/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/jennifer-newstead/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/john-ternus/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/johny-srouji/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/katherine-adams/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/kevan-parekh/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/kristin-huguet-quayle/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/luca-maestri/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/mike-fenger/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/molly-anderson/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/phil-schiller/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/sabih-khan/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/steve-lemay/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/tim-cook/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/leadership/tor-myhren/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/contact/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/contact/copyright-infringement.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/contact/counterfeit-prevention.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/contact/piracy.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/contact/rights-permissions.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/contact/trademark-information.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/education/apple-school-manager/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/enterprise/apple-business-manager/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/enterprise/datatransfer/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/copyright-claims-board.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/app-store/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/app-store/app-name-dispute.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/app-store/app-store-dispute.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/books/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/books/books-dispute.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/icloud/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/music/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/music/music-dispute.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/music/ringtones-dispute.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/music/tv-film-dispute.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/news/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/news/news-dispute.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/original-content/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/podcasts/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/podcasts/podcasts-dispute.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/dispute-forms/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/frand/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/guidelinesfor3rdparties.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/piracy.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/policies/ideas.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/tld/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/tld/anti-abuse-policy/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/tld/czds-policy/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/tld/dps/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/tld/registration-policy/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/intellectual-property/trademark/appletmlist.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/icloud/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/icloud/us-en/terms.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/icloud/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/itunes/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/itunes/giftcards/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/itunes/giftcards/us/terms.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/itunes/giftcards/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/itunes/testflight/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/itunes/testflight/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/itunes/us/terms.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/itunes/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/internet-services/terms/site.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/more-resources/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/more-resources/gtc.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/more-resources/settlement/apple-bag-check-settlement.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/more-resources/settlement/foreman.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/more-resources/supplier-provisions.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/platform-services/apple-business/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/platform-services/apple-school/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/platform-services/datatransfer/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/privacy/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/acpa.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/acrapac.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/actssgeos.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/appforipad.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/appforiphone.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/appgeos.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/applecareforenterprise/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/applecareforenterprise/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/applecareplus/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/business-essentials/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/cooperative-support/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/education/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/education/applecareplus_mac_nf.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/education/ipad-mac/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/applecare/education/ipad-multipack/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/apple-service-certification-policies/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/apple-service-certification-policies/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certification_policies_applecare.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreement.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreementbrpt.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreementde.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreementes.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreementfr.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreementhans.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreementhant.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreementit.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreementjp.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreementko.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/certification/certprogagreementth.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/iphoneinstallments_us/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/iphoneupgrade_texting_us/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/iphoneupgrade_us/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/recycle/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/recycle/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/sales-policies/online-store-education-individuals.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/sales-policies/online-store-enterprise.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/sales-policies/online-store-higher-education.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/sales-policies/online-store-k12-schools.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/sales-policies/online-store.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/sales-policies/reseller.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/sales-policies/retail.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/support-assistant/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/support-assistant/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/ers/inwarranty.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/ers/outofwarranty.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/iphonears/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/iphonears/inwarranty.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/iphonears/outofwarranty.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsar/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsbrpt/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsda/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsde/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsen/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermses/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsfi/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsfr/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsfrca/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermshans/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermshant/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsit/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsjv/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsmxes/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsnl/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsno/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermsru/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/servicetermssv/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/generalservice/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/repair/retailservice.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/terms/training/trainingservice.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/trade-in/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sales-support/trade-in/ww/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/sla/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/warranty/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/warranty/obligor.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/legal/warranty/statutoryrights.html",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/logic-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac-mini/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac-mini/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac-mini/mac-does-that/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac-mini/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac-studio/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac-studio/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac-studio/mac-does-that/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac-studio/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/?focus=apple-intelligence",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/?focus=apple-values",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/?focus=built-for-ai",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/?focus=compatibility",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/?focus=durability",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/?focus=mac-and-iphone",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/?focus=performance-and-battery",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/?focus=privacy-and-security",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/best-mac/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/garageband/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/mac/mac-does-that/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-air/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-air/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-air/mac-does-that/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-air/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-neo/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-neo/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-neo/mac-does-that/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-neo/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-pro/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-pro/mac-does-that/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macbook-pro/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/macos/continuity/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/maps/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/numbers/compatibility/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/os/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/os/ios/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/os/ipados/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/os/macos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/os/visionos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/os/watchos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/pages/compatibility/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/pixelmator-pro/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/privacy/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/privacy/control/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/privacy/features/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/privacy/labels/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/product-red/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/promo/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/racial-equity-justice-initiative/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/business/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/downtownnashville/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/geniusbar/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/instore-shopping-session/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/instore-shopping-session/session-selection/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/instore-shopping-session/session-selection/?topic=visionpro",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/instore-shopping-session/session-selection/?topic=visionpro&resToken=ac31c6b7-3a62-e825-f67d-1b2ec59c7f88",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/miamiworldcenter/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/michiganavenue/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/storelist/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/retail/towertheatre/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/safari/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/services/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/siri/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/sitemap/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/store",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/store-opening-letter/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/studio-display-xdr/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/studio-display-xdr/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/studio-display/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/studio-display/specs/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/supply-chain/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-home/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/about/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/news/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/black-bird/trailers-videos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/duck-and-goose/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/duck-and-goose/cast-crew/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/duck-and-goose/trailers-videos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/greatness-code/cast-crew/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/physical/trailers-videos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/slow-horses/cast-crew/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/the-mosquito-coast/trailers-videos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/the-problem-with-jon-stewart/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/the-problem-with-jon-stewart/cast-crew/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/the-problem-with-jon-stewart/trailers-videos/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/tv-pr/originals/the-sky-is-everywhere/images/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us-edu/store",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=12inchmacbook&fh=44c7&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=13_mbp_thdblt3_late2016&fh=4803&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=13inchmacbookair&fh=2c0e&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=13inchmacbookair2020m1&fh=8a4b3a&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=13inchmacbookair2022m2&fh=c3db8a&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=13inchmacbookair2024m3&fh=182ad0&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=13inchmacbookpro2020m1&fh=559a0f&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=13inchmacbookpro2022m2&fh=8cddbe&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=13inchmacbookproretinadisplay&fh=2c11&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=14inchmacbookpro2021m1&fh=fd3bbd&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=15_mbp_thdblt3_late2016&fh=4804&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=15inchmacbookair2024m3&fh=15eca4&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=15inchmacbookproretinadisplay&fh=2c15&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=16inchmacbookpro2019&fh=4c0f&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=16inchmacbookpro2023&fh=c0a89e&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=21_5imac_2019&fh=4b5d&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=21_5imac_thdblt3_mid2017&fh=48cc&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=21_5inchimacretina4k&fh=472e&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=24imac2021m1&fh=86e589&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=24imac2023&fh=38c9fc&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=27imac_2019&fh=4b5e&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=27imac_thdblt3_mid2017&fh=48cd&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=27imacpro_2017&fh=499c&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=27inchimacretina5k&fh=472f&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=apple&fh=3214&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=appletv4&fh=46dd&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=appletv4k&fh=494e&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=appletv4k2021&fh=48b3d3&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=applewatchband&fh=45b6&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=beats&fh=3230&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=bluetooth&fh=3028&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=case&fh=45d0&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=caseios&fh=45d1&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=fluoroelastomer&fh=44f5&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=headphone&fh=45f6&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipad10gen2022&fh=a214a4&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipad6gen&fh=43dd&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipad8gen2020&fh=4d0d&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipad9gen2021&fh=5f1244&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipad_10_2_2019&fh=4b9e&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipad_9_7&fh=48af&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipad_9_7_2018&fh=4a01&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadair2019&fh=4b33&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadair4gen2020&fh=4d0e&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadair5gen2022&fh=f0fcef&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadmini2019&fh=4b34&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadmini4&fh=4670&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadmini6gen2021&fh=90d6ca&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro11_3gen2021&fh=242f8c&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro11_4gen2022&fh=f1a12c&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro129_5gen2021&fh=ad97f7&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro129_6gen2022&fh=ea2e71&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro_10_5&fh=48d0&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro_11&fh=4a96&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro_11_2020&fh=4c7a&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro_12_9&fh=470e&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro_12_9_2&fh=48e4&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro_12_9_2020&fh=4c7b&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro_12_9_3&fh=4a97&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipadpro_9_7&fh=470f&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone11&fh=4bb4&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone11pro&fh=4bb5&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone11promax&fh=4bb6&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone12&fh=71796d&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone12mini&fh=d29c9d&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone12pro&fh=d0d8d7&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone12promax&fh=680a8c&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone13&fh=158b06&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone13mini&fh=970da9&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone13pro&fh=52ee05&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone13promax&fh=f658c9&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone14&fh=281ecc&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone14plus&fh=289141&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone14pro&fh=b02950&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone14promax&fh=df8149&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone15&fh=22d6b6&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone15plus&fh=55bc87&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone15pro&fh=ac89a6&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone15promax&fh=6be313&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone6s&fh=468d&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone6splus&fh=468e&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone7&fh=47e0&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone7plus&fh=47e1&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone8&fh=4957&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphone8plus&fh=4958&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphonese&fh=471d&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphonese2&fh=4c83&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphonese3&fh=c23a42&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphonex&fh=4959&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphonexr&fh=4a77&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphonexs&fh=4a78&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=iphonexsmax&fh=4a79&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=ipodtouch&fh=2e74&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=macmini&fh=2c1b&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=macmini2020m1&fh=dca40e&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=macmini_thdblt3_late2018&fh=4a95&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=macpro&fh=437d&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=macpro2019&fh=4b82&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=macpro2023&fh=d48a44&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=macstudio2022&fh=65e0aa&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=macstudio2023&fh=99e1a7&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=magsafe&fh=930a99&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=onear&fh=45a9&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=red&fh=2ff2&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=series1&fh=49fe&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=series2&fh=49ff&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=series3&fh=4a00&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=series4&fh=4a7a&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=series5&fh=4bb7&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=series6&fh=4d1c&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=series7&fh=9ceacd&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=series8&fh=2653b6&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=series9&fh=7f9533&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=silicone&fh=2d07&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=watch38mm&fh=44d1&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=watch40mm&fh=4a7b&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=watch41mm&fh=14313&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=watch42mm&fh=44d2&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=watch44mm&fh=4a7c&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=watch45mm&fh=96d651&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=watch49mm&fh=47a111&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=watchse&fh=4d1d&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=watchultra2&fh=53c158&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?f=wireless&fh=30b5&sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us/search/product-red?sel=accessories",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us_epp_55499/store",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/us_epp_67909/store",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/usergroups/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/wallet/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/?focus=apple-watch-and-iphone",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/?focus=apple-watch-for-your-kids",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/?focus=apple-watch-ultra-3",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/?focus=connectivity",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/?focus=fitness",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/?focus=health",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/?focus=personalization",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/?focus=safety",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/battery/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/cellular/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/close-your-rings/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/compare/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/watch/why-apple-watch/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/working-with-apple-services/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    },
+    {
+      "loc": "https://www.apple.com/wtgh/re/",
+      "lastmod": "",
+      "changefreq": "",
+      "priority": ""
+    }
+  ]
+}
